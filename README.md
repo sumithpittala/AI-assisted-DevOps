@@ -2,7 +2,7 @@ AI-Assisted DevOps (AIOps)
 
 This project builds an automated feedback loop where Prometheus detects an issue, Alertmanager triggers an AI agent, and the AI agent executes a fix (like restarting a pod) while keeping you informed via Grafana and a chatbot.
 
-Tech stack used -
+Tech Stack used -
 - python
 - openAI
 - prometheus
@@ -10,7 +10,8 @@ Tech stack used -
 - alert manager
 - kubernetes
 
-working model -
+Working Model -
+
 Monitoring: Using Prometheus to monitor the Kubernetes cluster. Define an alert rule (e.g., "Alert if Memory > 90%" or "Alert if Pod is in CrashLoopBackOff").
 
 Webhook: Configuring Alertmanager to send a webhook notification to the python AI agent instead of just sending an email.
