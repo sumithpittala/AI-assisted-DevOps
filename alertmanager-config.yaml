@@ -1,0 +1,13 @@
+apiVersion: monitoring.coreos.com/v1alpha1
+kind: AlertmanagerConfig
+metadata:
+  name: aiops-webhook-config
+  namespace: monitoring
+spec:
+  route:
+    receiver: 'aiops-handler'
+    repeatInterval: 5m
+  receivers:
+  - name: 'aiops-handler'
+    webhookConfigs:
+    - url: 'http://host.minikube.internal:5001/alert'
